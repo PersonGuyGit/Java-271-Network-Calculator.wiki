@@ -11,3 +11,9 @@ This project does not have a licence, but we would love you to use it (just don'
 If you have any questions about this project, you can reach me at lukegebbink@gmail.com
 
 
+Troubleshooting Guide:
+
+There are some issues getting this program to run without the newest JRE and(or)MYSQL
+
+You should look at the finalCode.txt, to find what configs you should use for your mySQL database.
+
